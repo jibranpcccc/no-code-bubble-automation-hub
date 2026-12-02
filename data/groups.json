@@ -1,5 +1,24 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-reddit-12",
+    "title": "r/appsmith Internal Tools",
+    "platform": "Reddit",
+    "category": "Low-Code Dashboards",
+    "memberCount": "8,500+ members",
+    "description": "Building internal administrative panels, SQL database connectors, and enterprise low-code apps.",
+    "joinUrl": "https://www.reddit.com/r/appsmith/",
+    "tags": [
+      "appsmith",
+      "internal-tools",
+      "lowcode",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-02"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-reddit-11",
     "title": "r/IndieHackers Bootstrapping",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-30"
   },
   {
@@ -867,24 +886,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-reddit-12",
-    "title": "r/appsmith Internal Tools",
-    "platform": "Reddit",
-    "category": "Low-Code Dashboards",
-    "memberCount": "8,500+ members",
-    "description": "Building internal administrative panels, SQL database connectors, and enterprise low-code apps.",
-    "joinUrl": "https://www.reddit.com/r/appsmith/",
-    "tags": [
-      "appsmith",
-      "internal-tools",
-      "lowcode",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-reddit-13",
