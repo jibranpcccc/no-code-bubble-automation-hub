@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-reddit-14",
+    "title": "r/software Architecture Forum",
+    "platform": "Reddit",
+    "category": "Software Design",
+    "memberCount": "420,000+ members",
+    "description": "System design trade-offs between custom codebases and scalable no-code component stacks.",
+    "joinUrl": "https://www.reddit.com/r/software/",
+    "tags": [
+      "software",
+      "engineering",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-reddit-13",
     "title": "r/AIAgents Agentic Workflows",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06"
   },
   {
@@ -905,23 +923,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-reddit-14",
-    "title": "r/software Architecture Forum",
-    "platform": "Reddit",
-    "category": "Software Design",
-    "memberCount": "420,000+ members",
-    "description": "System design trade-offs between custom codebases and scalable no-code component stacks.",
-    "joinUrl": "https://www.reddit.com/r/software/",
-    "tags": [
-      "software",
-      "engineering",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-reddit-15",
