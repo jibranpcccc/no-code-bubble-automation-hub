@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-discord-16",
+    "title": "Bubble Official Community Forum",
+    "platform": "Forum",
+    "category": "No-Code Development",
+    "memberCount": "42,000+ members",
+    "description": "Active Discord for Bubble builders debugging responsive layouts, database constraints, and API connector plugins.",
+    "joinUrl": "https://forum.bubble.io",
+    "tags": [
+      "bubble",
+      "nocode",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-reddit-15",
     "title": "r/webdev Modern Web Engineering",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -944,23 +962,6 @@
     "lastUpdated": "2026-09-13"
   },
   {
-    "id": "no-code-web-apps-bubble-io-builders-hub-discord-16",
-    "title": "Bubble Official Community Forum",
-    "platform": "Forum",
-    "category": "No-Code Development",
-    "memberCount": "42,000+ members",
-    "description": "Active Discord for Bubble builders debugging responsive layouts, database constraints, and API connector plugins.",
-    "joinUrl": "https://forum.bubble.io",
-    "tags": [
-      "bubble",
-      "nocode",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-17",
     "title": "Webflow Official Discourse Forum",
     "platform": "Forum",
@@ -1108,23 +1109,6 @@
       "webflow",
       "design",
       "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-forum-26",
-    "title": "Bubble Official Community Forum",
-    "platform": "Forum",
-    "category": "Visual Programming",
-    "memberCount": "180,000+ members",
-    "description": "The definitive archive of Bubble solutions, database optimizations, and community-built plugin documentation.",
-    "joinUrl": "https://forum.bubble.io",
-    "tags": [
-      "bubble",
-      "plugins",
-      "forum"
     ],
     "verified": true,
     "featured": false,
