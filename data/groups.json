@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-discord-17",
+    "title": "Webflow Official Discourse Forum",
+    "platform": "Forum",
+    "category": "Visual Development",
+    "memberCount": "68,000+ members",
+    "description": "Webflow agency owners, CSS wizards, and client-first framework developers sharing cloneables.",
+    "joinUrl": "https://discourse.webflow.com",
+    "tags": [
+      "webflow",
+      "design",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-16",
     "title": "Bubble Official Community Forum",
     "platform": "Forum",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -960,23 +978,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-discord-17",
-    "title": "Webflow Official Discourse Forum",
-    "platform": "Forum",
-    "category": "Visual Development",
-    "memberCount": "68,000+ members",
-    "description": "Webflow agency owners, CSS wizards, and client-first framework developers sharing cloneables.",
-    "joinUrl": "https://discourse.webflow.com",
-    "tags": [
-      "webflow",
-      "design",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-18",
