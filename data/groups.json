@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-discord-18",
+    "title": "Flutter App Builders Official Discord",
+    "platform": "Discord",
+    "category": "Cross-Platform No-Code",
+    "memberCount": "31,000+ members",
+    "description": "Multi-tool no-code discussions comparing FlutterFlow, Bubble, WeWeb, Supabase, and Xano.",
+    "joinUrl": "https://discord.gg/flutter",
+    "tags": [
+      "nocode",
+      "lowcode",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-17",
     "title": "Webflow Official Discourse Forum",
     "platform": "Forum",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -978,23 +996,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-discord-18",
-    "title": "Flutter App Builders Official Discord",
-    "platform": "Discord",
-    "category": "Cross-Platform No-Code",
-    "memberCount": "31,000+ members",
-    "description": "Multi-tool no-code discussions comparing FlutterFlow, Bubble, WeWeb, Supabase, and Xano.",
-    "joinUrl": "https://discord.gg/flutter",
-    "tags": [
-      "nocode",
-      "lowcode",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-19",
