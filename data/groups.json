@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-discord-19",
+    "title": "Make Automation Guild Discord",
+    "platform": "Discord",
+    "category": "Integration & Webhooks",
+    "memberCount": "25,000+ members",
+    "description": "Complex webhook routing, error fallback branches, and high-frequency Make scenario optimization.",
+    "joinUrl": "https://discord.gg/make",
+    "tags": [
+      "make",
+      "automation",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-18",
     "title": "Flutter App Builders Official Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -996,23 +1014,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-discord-19",
-    "title": "Make Automation Guild Discord",
-    "platform": "Discord",
-    "category": "Integration & Webhooks",
-    "memberCount": "25,000+ members",
-    "description": "Complex webhook routing, error fallback branches, and high-frequency Make scenario optimization.",
-    "joinUrl": "https://discord.gg/make",
-    "tags": [
-      "make",
-      "automation",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-20",
