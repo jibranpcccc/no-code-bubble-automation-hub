@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-discord-21",
+    "title": "Zapier Official Community",
+    "platform": "Forum",
+    "category": "API Integrations",
+    "memberCount": "34,000+ members",
+    "description": "Discussion on Zapier tables, custom code actions (Python/JS), and webhook integrations.",
+    "joinUrl": "https://community.zapier.com",
+    "tags": [
+      "zapier",
+      "integrations",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-20",
     "title": "Airtable Community Platform",
     "platform": "Forum",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21"
   },
   {
@@ -1034,23 +1052,6 @@
     "lastUpdated": "2026-09-13"
   },
   {
-    "id": "no-code-web-apps-bubble-io-builders-hub-discord-21",
-    "title": "Zapier Official Community",
-    "platform": "Forum",
-    "category": "API Integrations",
-    "memberCount": "34,000+ members",
-    "description": "Discussion on Zapier tables, custom code actions (Python/JS), and webhook integrations.",
-    "joinUrl": "https://community.zapier.com",
-    "tags": [
-      "zapier",
-      "integrations",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-22",
     "title": "Startups & Micro-SaaS Discord",
     "platform": "Discord",
@@ -1113,23 +1114,6 @@
       "webflow",
       "design",
       "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-forum-27",
-    "title": "Zapier Official Community",
-    "platform": "Forum",
-    "category": "Integration Architecture",
-    "memberCount": "95,000+ members",
-    "description": "Troubleshooting webhook triggers, custom Python actions, and API rate limits on Zapier.",
-    "joinUrl": "https://community.zapier.com",
-    "tags": [
-      "zapier",
-      "integrations",
-      "forum"
     ],
     "verified": true,
     "featured": false,
