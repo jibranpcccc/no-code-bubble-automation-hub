@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-discord-22",
+    "title": "Startups & Micro-SaaS Discord",
+    "platform": "Discord",
+    "category": "Early-Stage Founders",
+    "memberCount": "95,000+ members",
+    "description": "Founders sharing launch strategies, user feedback, and early monetization milestones for no-code apps.",
+    "joinUrl": "https://discord.gg/startups",
+    "tags": [
+      "startups",
+      "founders",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-discord-21",
     "title": "Zapier Official Community",
     "platform": "Forum",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -1050,23 +1068,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-discord-22",
-    "title": "Startups & Micro-SaaS Discord",
-    "platform": "Discord",
-    "category": "Early-Stage Founders",
-    "memberCount": "95,000+ members",
-    "description": "Founders sharing launch strategies, user feedback, and early monetization milestones for no-code apps.",
-    "joinUrl": "https://discord.gg/startups",
-    "tags": [
-      "startups",
-      "founders",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-telegram-23",
