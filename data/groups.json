@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-telegram-25",
+    "title": "Webflow Creators Telegram",
+    "platform": "Telegram",
+    "category": "Visual CMS",
+    "memberCount": "22,000+ members",
+    "description": "Daily cloneable showcases, animation presets, and client onboarding agreements for Webflow devs.",
+    "joinUrl": "https://t.me/webflow",
+    "tags": [
+      "webflow",
+      "design",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-telegram-24",
     "title": "Automation Masters Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1104,23 +1122,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-telegram-25",
-    "title": "Webflow Creators Telegram",
-    "platform": "Telegram",
-    "category": "Visual CMS",
-    "memberCount": "22,000+ members",
-    "description": "Daily cloneable showcases, animation presets, and client onboarding agreements for Webflow devs.",
-    "joinUrl": "https://t.me/webflow",
-    "tags": [
-      "webflow",
-      "design",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-forum-29",
