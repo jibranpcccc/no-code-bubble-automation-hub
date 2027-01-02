@@ -1,5 +1,23 @@
 [
   {
+    "id": "no-code-web-apps-bubble-io-builders-hub-forum-29",
+    "title": "Make Official Community Forum",
+    "platform": "Forum",
+    "category": "Complex Scenarios",
+    "memberCount": "88,000+ members",
+    "description": "Advanced scenario architecture, custom webhook error handling, and API integration tutorials.",
+    "joinUrl": "https://community.make.com",
+    "tags": [
+      "make",
+      "scenarios",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "no-code-web-apps-bubble-io-builders-hub-telegram-25",
     "title": "Webflow Creators Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1122,23 +1140,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "no-code-web-apps-bubble-io-builders-hub-forum-29",
-    "title": "Make Official Community Forum",
-    "platform": "Forum",
-    "category": "Complex Scenarios",
-    "memberCount": "88,000+ members",
-    "description": "Advanced scenario architecture, custom webhook error handling, and API integration tutorials.",
-    "joinUrl": "https://community.make.com",
-    "tags": [
-      "make",
-      "scenarios",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "no-code-web-apps-bubble-io-builders-hub-forum-30",
